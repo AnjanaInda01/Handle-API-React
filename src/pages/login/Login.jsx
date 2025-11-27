@@ -18,6 +18,8 @@ import { useState } from "react";
 
 export default function Login() {
   const [showPassword, setShowPassword] = useState(false);
+  
+
   return (
     <Box
       sx={{
@@ -26,7 +28,7 @@ export default function Login() {
         display: "flex",
         justifyContent: "center",
         alignItems: "center",
-        background: "#f1f1f1", 
+        background: "#f1f1f1",
         padding: "20px",
       }}
     >
@@ -52,7 +54,6 @@ export default function Login() {
           Login
         </Typography>
 
-        {/* Username */}
         <TextField
           fullWidth
           label="Enter username"
@@ -66,7 +67,6 @@ export default function Login() {
           }}
         />
 
-        {/* Password with eye toggle */}
         <TextField
           fullWidth
           label="Enter password"
@@ -90,20 +90,37 @@ export default function Login() {
             ),
           }}
         />
+        <div style={{display:'flex',justifyContent:'space-between'}}>
+          <Button
+            variant="outlined"
+            sx={{
+              marginTop: "10px",
+              padding: "10px 0",
+              borderRadius: "10px",
+              fontSize: "16px",
+              fontWeight: "bold",
+              textTransform: "none",
+              width:'100px'
+            }}
 
-        <Button
-          variant="contained"
-          sx={{
-            marginTop: "10px",
-            padding: "10px 0",
-            borderRadius: "10px",
-            fontSize: "16px",
-            fontWeight: "bold",
-            textTransform: "none",
-          }}
-        >
-          Login
-        </Button>
+          >
+            Register
+          </Button>
+          <Button
+            variant="contained"
+            sx={{
+              marginTop: "10px",
+              padding: "10px 0",
+              borderRadius: "10px",
+              fontSize: "16px",
+              fontWeight: "bold",
+              textTransform: "none",
+              width:'100px'
+            }}
+          >
+            Login
+          </Button>
+        </div>
       </Card>
     </Box>
   );
